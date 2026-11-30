@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found | JCM Photography</title>
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="display:grid;place-items:center;min-height:100vh;text-align:center;padding:24px;background:#110e0c;color:#f3f1ee;font-family:Questrial,system-ui,sans-serif">
+<main>
+  <h1 style="font:400 16px/1 Questrial,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:#c9a45c;margin:0">Page not found</h1>
+  <p style="margin:16px 0 28px;color:#cfc8c0">This path is not in the book.</p>
+  <a id="home-link" href="./" style="display:inline-flex;align-items:center;padding:12px 28px;border:1.5px solid #c9a45c;color:#c9a45c;letter-spacing:.28em;text-transform:uppercase;font:400 13px/1 Questrial,sans-serif;text-decoration:none">Back to the gallery</a>
+</main>
+<script>
+(function(){
+  var host=location.hostname;
+  var segs=location.pathname.split('/').filter(Boolean);
+  var a=document.getElementById('home-link');
+  if(!a) return;
+  if(/\.github\.io$/.test(host) && segs[0]) a.setAttribute('href','/'+segs[0]+'/');
+  else a.setAttribute('href','/');
+})();
+</script>
+</body>
+</html>
